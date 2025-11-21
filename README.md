@@ -10,10 +10,22 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npm install
    ```
 
+2. Run expo prebuild
+
+   ```bash
+   npx expo prebuild
+   ```
+
 2. Start the app
 
    ```bash
    npx expo start
+   ```
+
+   iOS:
+
+   ```bash
+   npm run ios
    ```
 
 In the output, you'll find options to open the app in a
